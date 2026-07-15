@@ -1,0 +1,24 @@
+{
+  "name": "tailorfit-backend",
+  "version": "1.0.0",
+  "description": "TailorFit AI - backend API (AI resume tailoring, ATS scoring, cover letters, career coach chat, auth, payments)",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "mammoth": "^1.7.2",
+    "multer": "^1.4.5-lts.1",
+    "openai": "^6.46.0",
+    "pdf-parse": "^1.1.1",
+    "razorpay": "^2.9.4",
+    "uuid": "^9.0.1"
+  }
+}
